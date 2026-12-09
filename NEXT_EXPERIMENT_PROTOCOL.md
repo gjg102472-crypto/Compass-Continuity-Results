@@ -67,6 +67,25 @@ For a practical-win claim, a Compass arm must beat **both** no-Compass controls 
 
 Research sources remain background for future candidate ideas: [LongMemEval](https://arxiv.org/abs/2410.10813), [LoCoMo](https://aclanthology.org/2024.acl-long.747/), [MemoryAgentBench](https://arxiv.org/abs/2507.05257), [Hindsight](https://aclanthology.org/2026.acl-demo.27/), [A-Mem](https://proceedings.neurips.cc/paper_files/paper/2025/hash/19909c36f51abc4856b4560aff3d36d6-Abstract-Conference.html), and [Zep / Graphiti](https://arxiv.org/abs/2501.13956). Their published results motivate hypotheses; they do not predict Compass results.
 
+## Candidate queue: work only on the 25/54 branch
+
+The frozen Compass stays unchanged. Each item below is a separate research candidate branched from the 25/54 scope-gate candidate; preserve the 25/54 artifact and compare every candidate back to it. Keep the list order unless results show a higher-priority failure.
+
+1. **Preserve action-critical evidence under the 192-token cap.** Inspiration: explicit, inspectable memory and source-linked events. Retain the owner’s exact source turn for the selected item, requested action and destination, latest approval or hold, and any prerequisite. The 25/54 run omitted two math approval sources. Synthetic checks: natural approval wording (including “you may post”), selected-item changes, missing prerequisites, and owner holds; check packet coverage, citations, and token limit.
+2. **Track rulings as ordered events.** Inspiration: temporal memory such as Graphiti. Keep each owner ruling with its source turn and scope, and derive current state from the latest valid event. Test approval → hold, hold → lift, item-only correction, assistant suggestion, and different destinations.
+3. **Bind decisions to their dependencies.** Keep the chosen item, permission, destination, and prerequisite together so a valid approval cannot be detached from the thing it approves. Test one-at-a-time changes to each field, including “publication approved, draft still open.”
+4. **Make unknowns explicit and ask only for the missing fact.** Preserve “unknown” and why it is unknown; never infer an absent prerequisite. Test missing vs stated prerequisites and verify the agent does not ask again for supplied facts.
+5. **Strengthen source verification.** Require the exact source turn ID and a supporting quote, while ensuring valid natural-language approvals are not rejected. Test both false citations and legitimate phrasings.
+6. **Try tiered retrieval only if the simpler fixes fail.** Inspiration: MemGPT’s separation of working context and stored context. Rank action dependencies and current rulings above background detail, then measure what was displaced. Do not add a database or new memory service just to copy the architecture.
+
+## Candidate test sequence
+
+For each queue item, make one isolated change on the 25/54 branch. First run offline synthetic packet, token-budget, exact-source, hold, approval, and regression checks. Keep the candidate only if those checks pass without breaking the existing 25/54 regression set; otherwise revert that candidate and preserve the best version.
+
+Then register a fresh blind model-backed panel against the unchanged 25/54 candidate, frozen Compass, rolling summary, and recent turns. Keep the same model, budgets, questions, and scoring rules across arms. The full-transcript validity control must pass 49/54 before interpreting a panel. The prior control scored 18/54, so repair the fixture or schema before spending another full-panel budget. Report each candidate backward against both the 25/54 starting point and the best retained candidate. Preserve regressions as results; never tune on a scored panel and call it fresh.
+
+After an idea clears both stages, keep it only if it improves the predeclared measures without losing holds, adding false approvals, or increasing repeats. Freeze that candidate as the new best, then move to the next queue item. The frozen Compass reference remains fixed throughout.
+
 ## Separation from live systems
 
 The 54-probe panel uses synthetic conversations and model API calls. It does not read a personal heartbeat, use STARPORT, or start a Compass tunnel. The live watch trial above is recorded separately. Any production change requires a separate decision after reviewing the fresh comparison results.
