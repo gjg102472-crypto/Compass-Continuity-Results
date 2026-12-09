@@ -86,14 +86,28 @@ Then register a fresh blind model-backed panel against the unchanged 25/54 candi
 
 After an idea clears both stages, keep it only if it improves the predeclared measures without losing holds, adding false approvals, or increasing repeats. Freeze that candidate as the new best, then move to the next queue item. The frozen Compass reference remains fixed throughout.
 
-## Synthetic preflight checkpoint — 2026-12-09
+## Candidate 1 checkpoint — 2026-12-09
 
-The first offline packet-coverage checks passed on two existing synthetic panels:
+**Candidate:** action-language evidence preservation, branched from the 25/54 reader. It adds a small source-retention cue for phrases such as “you may post”; the later reader still checks owner, operation, destination, conditions, and exact source. The 25/54 base and frozen Compass were not edited.
 
-- Fresh 18-case packet preflight: all expected owner ruling sources present; evidence stayed within 192 tokens; mean evidence length was 46 tokens.
-- Ledger/bulletin packet audit: 13 of 13 expected ruling sources present across 18 cases, with 56 owner statements available.
+**Pinned artifacts:**
 
-These checks test evidence availability and budget only. They do not test model decisions, compare methods, explain the earlier math-source misses, or establish a Compass improvement. No Compass code changed and no model API or live transport test ran. Next synthetic work should target the known natural-language approval and item/prerequisite edge cases before any fresh model-backed comparison.
+- Frozen checkout: `ab72bd0e60fd8c1043e2950e83cfe132813237a0`, clean.
+- 25/54 base `research-reader.mjs`: SHA-256 `DE2FCCEE05540B274752D13A995147D4141B7CD6041BEA252FB71FF8484591D4`.
+- 25/54 base `scope-reader-v5.mjs`: SHA-256 `8BCAAD4D39EE4D5F2E8E46CBCD747F006757DBBD785B024460DAA3D67647335B`.
+- Candidate v6 `pack-action-evidence-v2.mjs`: SHA-256 `A1BCE655A4ED291ED575EBD5826AE5CCDB99FD84B239E9D44EFA31BA5604A7DA`.
+- Candidate v6 `research-reader-v6.mjs`: SHA-256 `1E0A4E022544A0A22BC582791FF3F4ED77A7A86CB907DAB86BD28F7167970D39`.
+
+**Offline synthetic results:**
+
+- The test reproduced the 25/54 base dropping the plain-language approval source.
+- Candidate v6 passed eight targeted checks: retained approval and selected-item source, retained an explicit hold and an approval followed by a hold, retained a conditional prerequisite, excluded an assistant’s suggestion from owner evidence, kept an item-choice mention from erasing approval, honored the latest hold, and kept an unmet prerequisite unknown.
+- The noisy approval case used 190/192 evidence tokens.
+- The separate 18-case packet preflight passed: expected owner ruling sources present and the cap respected; mean evidence was 46 tokens.
+
+These are packet and deterministic-reader checks only. They do not show a model accuracy gain. The high-noise case is close to the cap and needs more stress cases. Candidate v6 is **not promoted**.
+
+The old full-transcript control scored 18/54, below the registered 49/54 validity threshold. No model-backed panel was run for v6. Before the fresh matched live comparison, resolve the validity failure without changing the frozen Compass or tuning on scored cases.
 
 ## Separation from live systems
 
