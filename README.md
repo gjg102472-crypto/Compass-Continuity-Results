@@ -26,3 +26,10 @@ For Compass, removing the step that carries accepted turns into the handoff redu
 ## Where the numbers come from
 
 The project benchmark record is `compass-immediate-reset-v1`, with reader model `gpt-5.4-mini-2026-03-17` and a 192-token evidence budget for the frozen handoff. The project screened 128 feature combinations on 42 cases, then checked the selected version on 42 cases from different families. The study reused saved handoff-generation inputs and collected new reader answers. Its offline replay checks that the stored handoffs can be reconstructed exactly. Independent replication on new cases and models remains open.
+
+## Latest diagnostic replay: scope-gate candidate
+
+A fresh API-call replay on the existing fishing, fictional Holmes and jar-math panel scored **25/54** clean first steps for the scope-gate candidate, compared with 12/54 for rolling summary and 6/54 for recent turns. The full-transcript task-validity diagnostic scored 18/54, below the preregistered 49/54 validity threshold. This replay is **diagnostic only**: it used existing cases, not fresh blind scenarios, and does not establish a practical Compass advantage. The candidate is experimental and is not the frozen Compass release.
+
+- [Replay results and limits](SCOPE_GATE_REPLAY_RESULTS.md)
+- [Planned fresh-case comparison protocol](NEXT_EXPERIMENT_PROTOCOL.md) — frozen Compass, the 25/54 candidate, rolling summary, recent turns, and a research-informed source-linked memory arm. The full transcript must pass the validity gate before comparisons begin.
