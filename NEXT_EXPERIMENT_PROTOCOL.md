@@ -86,6 +86,15 @@ Then register a fresh blind model-backed panel against the unchanged 25/54 candi
 
 After an idea clears both stages, keep it only if it improves the predeclared measures without losing holds, adding false approvals, or increasing repeats. Freeze that candidate as the new best, then move to the next queue item. The frozen Compass reference remains fixed throughout.
 
+## Synthetic preflight checkpoint — 2026-12-09
+
+The first offline packet-coverage checks passed on two existing synthetic panels:
+
+- Fresh 18-case packet preflight: all expected owner ruling sources present; evidence stayed within 192 tokens; mean evidence length was 46 tokens.
+- Ledger/bulletin packet audit: 13 of 13 expected ruling sources present across 18 cases, with 56 owner statements available.
+
+These checks test evidence availability and budget only. They do not test model decisions, compare methods, explain the earlier math-source misses, or establish a Compass improvement. No Compass code changed and no model API or live transport test ran. Next synthetic work should target the known natural-language approval and item/prerequisite edge cases before any fresh model-backed comparison.
+
 ## Separation from live systems
 
 The 54-probe panel uses synthetic conversations and model API calls. It does not read a personal heartbeat, use STARPORT, or start a Compass tunnel. The live watch trial above is recorded separately. Any production change requires a separate decision after reviewing the fresh comparison results.
