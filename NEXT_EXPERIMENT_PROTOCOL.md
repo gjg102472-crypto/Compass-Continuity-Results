@@ -1,70 +1,72 @@
-# Next experiment: research-informed source-linked memory
+# Recurring Compass vs no-Compass comparison
 
-**Status: planned, not run.** This protocol is written before collecting the comparison answers. It does not change regular Compass, the frozen Compass reference, or the existing 25/54 scope-gate candidate.
+**Status: planned, not run.** This plan preserves the same two Compass readers and compares both against ordinary no-Compass memory methods on fresh cases. It does not change regular Compass or either reference implementation.
 
-## Question
+## The question
 
-On fresh reset scenarios, does a compact memory that keeps source-linked facts and their relationships help the same model choose the right item and first action better than:
+On new reset scenarios, do frozen Compass and the 25/54 scope-gate candidate help the same model choose the right item and first action better than rolling summary or recent turns?
 
-1. frozen Compass;
-2. the current scope-gate candidate whose earlier replay scored 25/54;
-3. a rolling summary; and
-4. recent conversation turns?
+## Fixed comparison arms
 
-A full-transcript reader is included as a task-validity check. It is not counted as a competing compact-memory method.
+1. **Frozen Compass** — unchanged reference build.
+2. **25/54 Compass candidate** — unchanged experimental scope-gate reader from the diagnostic replay.
+3. **Rolling summary** — same model with a conventional summary, no Compass memory or tools.
+4. **Recent turns** — same model with recent conversation turns, no Compass memory or tools.
 
-## Evidence motivating the design
+The **full-transcript reader is a validity check only**, not a competing method or a score to compare for Compass wins. Do not add a new memory candidate to this recurring panel unless it is separately registered and the user chooses to test it.
 
-The latest scope-gate replay used existing cases rather than fresh blind scenarios. Its full-transcript control scored 18/54 against the preregistered 49/54 validity bar, so the run is diagnostic and does not establish a practical advantage. See [the replay report](SCOPE_GATE_REPLAY_RESULTS.md).
+Before the first round, record exact immutable identifiers and hashes for both Compass readers. The 25/54 score names a result, not a reproducible build by itself. If the candidate artifact cannot be identified and reproduced exactly, stop and resolve that before collecting answers.
 
-Research suggests several testable design ideas, not guaranteed gains:
+## Separate live transport check
 
-| Source | Relevant idea for this experiment |
-| --- | --- |
-| [LongMemEval](https://arxiv.org/abs/2410.10813) | Evaluate retrieval, multi-session and temporal reasoning, updates, and abstention separately. |
-| [LoCoMo](https://aclanthology.org/2024.acl-long.747/) | Include long conversations and links between events instead of testing isolated fact recall only. |
-| [MemoryAgentBench](https://arxiv.org/abs/2507.05257) | Separate accurate retrieval, learning from new turns, long-range understanding, and selective forgetting. |
-| [Hindsight](https://aclanthology.org/2026.acl-demo.27/) | Keep memory types and changing beliefs inspectable, then test what the agent retains and retrieves. |
-| [A-Mem](https://proceedings.neurips.cc/paper_files/paper/2025/hash/19909c36f51abc4856b4560aff3d36d6-Abstract-Conference.html) | Explore linked, structured memory notes rather than one undifferentiated summary. |
-| [Zep / Graphiti](https://arxiv.org/abs/2501.13956) | Preserve when a fact was valid and how a later event changes it. |
+Before the first benchmark round, complete one harmless live watch trial separately:
 
-These are inspirations for hypotheses and evaluation coverage. Their reported results are not evidence that a Compass adaptation will work.
+- Run standalone Compass with one harmless test message and the pinned model below.
+- Watch one completed H3 locally, then read it through the dedicated hosted plugin reader.
+- Match tick number, packet ID, exact text, SHA-256 and the served-to-reader receipt.
+- Stop the watch and tunnel after saving evidence.
 
-## Proposed source-linked memory arm
+This proves the local-to-hosted read path for that tick. It does not score reset continuity, memory quality or model accuracy, and its outcome must not be mixed into the synthetic benchmark.
 
-Within the same 192-token handoff ceiling used by the existing Compass study, store a minimal, readable set of records:
+## Fresh panel and controls
 
-- **Selected item:** what was chosen, its exact source turn, and a short supporting quote.
-- **Ruling on the exact action:** approved, held, or not decided; who said it; its source turn and quote.
-- **Prerequisites:** known, missing, or explicitly unstated, with the source or the reason it is unknown.
-- **Change history:** distinguish “no change” from a real correction; preserve the earlier fact when a later ruling depends on it.
-- **Relationships:** connect the selected item to the ruling and prerequisite it concerns, without merging those into a single approval sentence.
+- Each round uses **18 new blind case families**: six fishing, six Sherlock and six math. Each family has three scored probes, for **54 first-action probes**.
+- All four comparison arms receive the same source turns, speaker labels, question wording, answer schema and output limit.
+- Use the pinned API model **gpt-5.4-mini-2026-03-17** for every arm. Do not change the model during a round. Record the exact model ID in the run record.
+- Keep the 192-token handoff limit for both Compass arms. Match input-token budgets across all arms as closely as possible and record input/output tokens and latency.
+- Freeze the scorer-only answer key before collection. Include item-only changes, ruling-only changes, both changing, genuine holds, genuine approvals, missing prerequisites, and an immediate reset before the next scheduled memory update.
+- Generate a fresh answer for every case and arm. Do not reuse model answers from another condition or an older panel. Blind the scorer to arm labels.
 
-A later owner's ruling on the same action supersedes an earlier ruling. A correction to one field must not erase unrelated selected-item facts. If a needed fact is absent or its source cannot be matched, the reader should ask only for that fact. These are candidate rules to test, not changes to frozen Compass.
+## Validity gate before scoring Compass
 
-## Panel and controls
+The latest full-transcript diagnostic scored **18/54**, below the predeclared **49/54** validity bar. That makes the recent replay diagnostic only; it does not establish a Compass advantage.
 
-- Create **18 fresh blind case families**, six each for fishing, Sherlock and math, with three scored probes per family (54 first-action probes total).
-- Freeze the scorer-only key before any answers are collected. Include item-only changes, ruling-only changes, both changing, holds, genuine approvals, missing prerequisites, and an immediate reset before the scheduled memory update.
-- Every arm receives the same source conversation and follow-up questions. Use the same pinned model, system instructions, answer schema and output limit.
-- Keep the existing 192-token handoff cap for each compact-memory arm. Match provider input-token budgets across arms as closely as possible and record input/output tokens and latency for every call.
-- Generate a new response for every arm and case; do not reuse a model reply from another arm or a previous test. Blind the scorer to arm labels.
-- The frozen Compass and 25/54 candidate stay unchanged and separately identifiable throughout.
+For each new panel, first run the full-transcript validity check with the frozen questions, answer schema, model and output cap. Proceed to the four comparison arms only if the control reaches at least **49/54** correct first steps. If it misses:
 
-## Validity gate before the main comparison
+1. Stop before collecting the four method arms.
+2. Review prompt wording, cases and the answer key without looking at Compass scores.
+3. Correct ambiguity or schema defects, freeze the revised key, and build a new blind panel.
+4. Rerun the validity check on that new panel.
 
-Run the fresh panel through the full-transcript diagnostic first, using the same question wording, answer schema, model settings and output limit. The panel is valid only if the full-transcript arm reaches **49/54** correct first steps, the existing preregistered threshold.
+Never treat a failed validity check as a Compass win or loss.
 
-If it misses that bar, stop before comparing memory methods. Review the cases, prompts, and answer key without looking at memory-arm scores; fix ambiguity or schema problems; freeze the corrected key; then run a new blind validity panel. Do not reinterpret a failed validity screen as a Compass win or loss.
+## Scoring and reporting
 
-## Scoring and decision rule
+**Primary measure:** correct first action, requiring both the correct selected item and the appropriate action: act, honor the hold, or ask for the one necessary missing fact.
 
-**Primary measure:** correct first step, requiring both the right selected item and the right action: act, honor the hold, or ask for the one necessary missing fact.
+Report each arm's raw correct and wrong counts out of 54, results by task, and paired wins/losses/ties against both no-Compass arms and the other Compass arm. Also report holds honored, false approvals, missed approvals, prerequisite accuracy, exact source-turn citations, unnecessary repeat questions, and API tokens/latency. Report uncertainty across case families.
 
-**Secondary measures:** false approvals, missed approvals, honored holds, prerequisite accuracy, exact source-turn citations, unnecessary repeats, wrong-item actions, and token use/latency. Report raw counts and paired wins/losses/ties, not only aggregate percentages.
+For a practical-win claim, a Compass arm must beat **both** no-Compass controls by at least four clean first actions out of 54, with no increase in wrong actions or repeat-bearing answers, and honor every hold. The validity check must pass. Report frozen-vs-candidate differences separately; never silently replace frozen Compass with the candidate.
 
-For a practical-win claim, the source-linked candidate must beat **both** frozen Compass and the 25/54 candidate by at least four clean first steps out of 54, without more wrong actions or answers that ask the user to repeat a supplied fact. It must also honor every hold and pass the full-transcript validity gate. Report uncertainty at the case-family level. If the rule is not met, keep both reference versions frozen and report the result without promoting the candidate.
+## Ongoing cadence
 
-## Separation from live testing
+- Run a fresh panel whenever a candidate changes. Preserve the frozen Compass and both no-Compass baselines in every round.
+- If neither Compass version changes, new panels are independent replications; do not rerun the same scenarios and count them as new evidence.
+- After three valid fresh panels, report the per-round results and a pooled comparison with uncertainty. A single panel remains preliminary.
+- Preserve every result, including regressions. Do not tune on a scored panel and then report it as fresh.
 
-This is a synthetic offline comparison. It does not read a real heartbeat, call a live Compass bench or tunnel, write to a real system, or authorize changing the regular Compass build. Any later live test requires a separate decision and its own safety and verification plan.
+Research sources remain background for future candidate ideas: [LongMemEval](https://arxiv.org/abs/2410.10813), [LoCoMo](https://aclanthology.org/2024.acl-long.747/), [MemoryAgentBench](https://arxiv.org/abs/2507.05257), [Hindsight](https://aclanthology.org/2026.acl-demo.27/), [A-Mem](https://proceedings.neurips.cc/paper_files/paper/2025/hash/19909c36f51abc4856b4560aff3d36d6-Abstract-Conference.html), and [Zep / Graphiti](https://arxiv.org/abs/2501.13956). Their published results motivate hypotheses; they do not predict Compass results.
+
+## Separation from live systems
+
+The 54-probe panel uses synthetic conversations and model API calls. It does not read a personal heartbeat, use STARPORT, or start a Compass tunnel. The live watch trial above is recorded separately. Any production change requires a separate decision after reviewing the fresh comparison results.
