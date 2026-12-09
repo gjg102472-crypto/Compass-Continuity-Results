@@ -101,8 +101,8 @@ After an idea clears both stages, keep it only if it improves the predeclared me
 **Offline synthetic results:**
 
 - The test reproduced the 25/54 base dropping the plain-language approval source.
-- Candidate v6 passed eight targeted checks: retained approval and selected-item source, retained an explicit hold and an approval followed by a hold, retained a conditional prerequisite, excluded an assistant’s suggestion from owner evidence, kept an item-choice mention from erasing approval, honored the latest hold, and kept an unmet prerequisite unknown.
-- The noisy approval case used 190/192 evidence tokens.
+- Candidate v6 passed nine targeted checks: retained approval and selected-item source, retained an explicit hold, an approval followed by a hold, and multiple action-scoped events, retained a conditional prerequisite, excluded an assistant’s suggestion from owner evidence, kept an item-choice mention from erasing approval, honored the latest hold, and kept an unmet prerequisite unknown.
+- The noisy approval case used 190/192 evidence tokens; a multi-event approval/hold case used 187/192.
 - The separate 18-case packet preflight passed: expected owner ruling sources present and the cap respected; mean evidence was 46 tokens.
 
 These are packet and deterministic-reader checks only. They do not show a model accuracy gain. The high-noise case is close to the cap and needs more stress cases. Candidate v6 is **not promoted**.
