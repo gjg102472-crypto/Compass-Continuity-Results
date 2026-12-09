@@ -1,2 +1,28 @@
-# Compass-Continuity-Results
-Project Compass benchmark results. How well does an AI carry a correction into a fresh conversation?
+# Can an AI carry a correction into a fresh conversation?
+
+Imagine telling an assistant, “Send the blue folder.” A moment later you correct yourself: “Use the green folder and hold it for review.” Then the conversation resets. An assistant that sends the green folder remembered the color and missed the instruction. The right answer is to hold the green folder for review. This invented example illustrates how the test was scored.
+
+Project Compass tested what happens when a reset arrives immediately after a person accepts a correction, before the next scheduled memory update finishes. Compass puts the accepted correction and its supporting earlier context into the handoff that the fresh conversation receives. The question was whether the assistant could choose **both the right item and the right action on its first response**.
+
+## What happened in 42 confirmation cases
+
+| What the new conversation received | Correct item and action on the first response | Weighted continuity on a separate four-story test |
+| --- | ---: | ---: |
+| Frozen Compass | 38/42 (90.5%) | 56.9% |
+| Earlier Compass version | 37/42 (88.1%) | 56.9% |
+| Rolling summary | 29/42 (69.0%) | 59.7% |
+| Recent conversation turns | 32/42 (76.2%) | 58.3% |
+
+Compass got six more cases right than recent conversation turns. Looking at the same cases side by side, Compass succeeded nine times when recent turns failed, and recent turns succeeded three times when Compass failed. The estimated advantage was 14.3 percentage points. An exploratory 95% interval, resampling the 18 confirmation case families, ranged from −5.1 to +32.6 points. That range includes zero, so the size and direction of the advantage on new families remain uncertain.
+
+The four-story test asked a broader question and gave half its scoring weight to a software task. Rolling summary earned the highest weighted continuity score there. All four methods passed all six executable software checks.
+
+## What another team can test
+
+Try a reset between an accepted correction and the next scheduled summary. Give each method the same conversation and follow-up question. Write down the expected item and action before collecting answers, keep the first response from each method, and score the two decisions together. Include cases in which only the item changes, only the action changes, and both change. Report which cases each method wins and loses.
+
+For Compass, removing the step that carries accepted turns into the handoff reduced the immediate-reset score from **38/42 to 12/42**. This gives another team a specific design choice to test.
+
+## Where the numbers come from
+
+The project benchmark record is `compass-immediate-reset-v1`, with reader model `gpt-5.4-mini-2026-03-17` and a 192-token evidence budget for the frozen handoff. The project screened 128 feature combinations on 42 cases, then checked the selected version on 42 cases from different families. The study reused saved handoff-generation inputs and collected new reader answers. Its offline replay checks that the stored handoffs can be reconstructed exactly. Independent replication on new cases and models remains open.
