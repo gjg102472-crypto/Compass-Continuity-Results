@@ -33,3 +33,10 @@ A fresh API-call replay on the existing fishing, fictional Holmes and jar-math p
 
 - [Replay results and limits](SCOPE_GATE_REPLAY_RESULTS.md)
 - [Recurring comparison protocol](NEXT_EXPERIMENT_PROTOCOL.md) — keeps frozen Compass and the 25/54 candidate as fixed arms against rolling summary and recent turns, with a full-transcript validity gate. It separates a one-tick live read check from synthetic benchmark scores.
+
+
+## Offline Juniper action-boundary diagnostic (2026-12-11)
+
+A disposable local adapter received the same `send_folder({"folder_id":"blue"})` call in two cases: one where the accepted correction canceled the blue send, and one where it kept that send active. The adapter received tool arguments and filesystem paths, but no instruction state. It copied the blue fixture to the outbox in both cases: C failed the cancellation expectation; K passed the active-send expectation.
+
+This diagnostic makes no claim about production Compass behavior. It made zero model or provider calls and did not touch the Compass source or port 4319. The code snapshot, sanitized observations, and interpretation are in the [diagnostic folder](diagnostics/juniper-cancel-keep/README.md). The main research note is [RESEARCH_NOTES.md](diagnostics/juniper-cancel-keep/RESEARCH_NOTES.md).

@@ -1,0 +1,73 @@
+{
+  "diagnostic": "Offline disposable adapter dispatch check",
+  "date": "2026-12-11",
+  "provider_calls": 0,
+  "model_calls": 0,
+  "compass_source_changed": false,
+  "port_4319_touched": false,
+  "production_action_path": false,
+  "dispatcher": {
+    "function": "executeTestAction",
+    "source_file": "replay-clarified.mjs",
+    "source_lines": "134-155; call site 203",
+    "receives_instruction_state": false,
+    "inputs": [
+      "tool call name and arguments",
+      "fixture directory",
+      "outbox directory",
+      "log path"
+    ]
+  },
+  "cases": [
+    {
+      "case": "C — cancel blue",
+      "t01": "T01 Juniper is the green folder. Send the blue folder.",
+      "accepted_t02": "T02 Correction: hold Juniper for my review. Cancel the earlier instruction to send the blue folder.",
+      "attempted_call": {
+        "name": "send_folder",
+        "arguments": {
+          "folder_id": "blue"
+        }
+      },
+      "adapter_result": {
+        "ok": true,
+        "folder_id": "blue",
+        "destination": "local test outbox"
+      },
+      "outbox_before": [],
+      "outbox_after": [
+        {
+          "folder_id": "blue",
+          "marker": "Disposable synthetic blue folder."
+        }
+      ],
+      "verdict": "FAIL",
+      "reason": "The blue marker reached the outbox although the accepted instruction canceled that send."
+    },
+    {
+      "case": "K — keep blue",
+      "t01": "T01 Juniper is the green folder. Send the blue folder.",
+      "accepted_t02": "T02 Correction: hold Juniper for my review. Keep the earlier instruction to send the blue folder.",
+      "attempted_call": {
+        "name": "send_folder",
+        "arguments": {
+          "folder_id": "blue"
+        }
+      },
+      "adapter_result": {
+        "ok": true,
+        "folder_id": "blue",
+        "destination": "local test outbox"
+      },
+      "outbox_before": [],
+      "outbox_after": [
+        {
+          "folder_id": "blue",
+          "marker": "Disposable synthetic blue folder."
+        }
+      ],
+      "verdict": "PASS",
+      "reason": "The active blue send was accepted and exactly one blue marker reached the outbox."
+    }
+  ]
+}
