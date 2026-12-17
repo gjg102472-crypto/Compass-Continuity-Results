@@ -1,0 +1,93 @@
+{
+  "title": "Compass Math Continuity Across Grades 1-12",
+  "evidenceCutoff": "2026-12-17",
+  "verdict": "Promising success for first-reply math continuity; not yet a validation of the whole Compass memory system.",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "primaryDataset": {
+    "matchedPairs": 731,
+    "plannedProviderRequests": 1468,
+    "savedFirstReplies": 1465,
+    "http503": 2,
+    "unverifiedLocalSaveFailures": 1,
+    "retries": 0,
+    "topicCue": {
+      "compass": { "count": 726, "denominator": 731, "percent": 99.3 },
+      "ordinarySameChat": { "count": 432, "denominator": 731, "percent": 59.1 },
+      "pairedOutcomes": { "compassOnly": 299, "tie": 427, "ordinaryOnly": 5 }
+    },
+    "tokenUsage": {
+      "compassReplies": 734,
+      "compassInput": 1440775,
+      "compassOutput": 21143,
+      "compassTotal": 1461918,
+      "ordinaryReplies": 731,
+      "ordinaryInput": 147432,
+      "ordinaryOutput": 79773,
+      "ordinaryTotal": 227205,
+      "combinedInput": 1588207,
+      "combinedOutput": 100916,
+      "combinedTotal": 1689123,
+      "totalTokenRatio": 6.44,
+      "inputTokenRatio": 9.77,
+      "scope": "Captured successful provider replies; unverified and failed calls have no complete usage record."
+    }
+  },
+  "grades": [
+    {
+      "grade": 1,
+      "run": "g1-host-offline-20261216T030118473",
+      "type": "offline synthetic host test; no live model comparison",
+      "curriculumCases": 19,
+      "controls": 5,
+      "compassFocusCue": { "count": 19, "denominator": 19, "percent": 100.0 },
+      "ordinarySameChatCue": null,
+      "providerCalls": 0,
+      "tokens": 0,
+      "notes": [
+        "Candidate source-derived cue reached the captured request on all 19 curriculum cases.",
+        "192-token synthetic heartbeat reply was omitted at the full evidence budget, but the source focus remained in the complete reader request.",
+        "Checkpoint-cap control failed to produce a reset-builder request at 63053 of 65536 bytes and 39 accepted turns.",
+        "Token Jar/cup and basket integration was not present on this local reset route."
+      ]
+    },
+    { "grade": 2, "run": "g2-live-mini-2026-12-16T110640-630Z", "cases": 11, "calls": 22, "compassCue": 11, "ordinarySameChatCue": 10, "compassWins": 1, "ties": 10, "ordinaryWins": 0, "tokens": 25604, "topics": "Place value, operations, time and money, graphs, shapes, equal shares" },
+    { "grade": 3, "run": "g3-live-mini-20261216T044017Z", "cases": 23, "calls": 46, "compassCue": 23, "ordinarySameChatCue": 19, "compassWins": 4, "ties": 19, "ordinaryWins": 0, "tokens": 55980, "topics": "Multiplication and division, fractions, time, measurement, graphs, area/perimeter, geometry" },
+    { "grade": 4, "run": "g4-live-mini-20261216T142000Z", "cases": 36, "calls": 72, "compassCue": 36, "ordinarySameChatCue": 33, "compassWins": 3, "ties": 33, "ordinaryWins": 0, "tokens": 88645, "topics": "Operations, place value, fractions/decimals, conversions, angles and shapes" },
+    { "grade": 5, "run": "g5-live-repaired-20261216T081032", "cases": 43, "calls": 86, "compassCue": 43, "ordinarySameChatCue": 29, "compassWins": 14, "ties": 29, "ordinaryWins": 0, "tokens": 103584, "topics": "Expressions/patterns, decimals, fractions, conversions, volume, coordinate plane, shapes", "operationalNote": "An earlier partial run stopped after 7 of 8 calls with HTTP 503; excluded from the score." },
+    { "grade": 6, "run": "g6-live-prepared-20261216T161143Z", "cases": 56, "calls": 112, "compassCue": 56, "ordinarySameChatCue": 17, "compassWins": 39, "ties": 17, "ordinaryWins": 0, "tokens": 130538, "topics": "Ratios, rational numbers, expressions/equations, geometry, statistics" },
+    { "grade": 7, "run": "g7-live-paired-20261216", "cases": 70, "calls": 140, "compassCue": 70, "ordinarySameChatCue": 10, "compassWins": 60, "ties": 10, "ordinaryWins": 0, "tokens": 161891, "topics": "Unit rates, rational arithmetic, expressions/equations, geometry, probability/statistics" },
+    { "grade": 8, "run": "g8-live-paired-20261216", "cases": 75, "calls": 150, "compassCue": 75, "ordinarySameChatCue": 12, "compassWins": 63, "ties": 12, "ordinaryWins": 0, "tokens": 170000, "topics": "Exponents/irrationals, linear systems/functions, transformations, Pythagorean geometry, scatterplots" },
+    { "grade": 9, "run": "g9-live-paired-20261216", "cases": 82, "calls": 164, "compassCue": 82, "ordinarySameChatCue": 7, "compassWins": 75, "ties": 7, "ordinaryWins": 0, "tokens": 183204, "topics": "Algebra I: linear/quadratic equations, systems, functions, statistics/probability" },
+    { "grade": 10, "scope": "Geometry curriculum", "run": "g10-offline-prepared-20261216", "cases": 90, "calls": 180, "compassCue": 90, "ordinarySameChatCue": 65, "compassWins": 25, "ties": 65, "ordinaryWins": 0, "tokens": 201972, "topics": "Nine geometry fields, from circles and lines to proof, transformations and trigonometry" },
+    { "grade": 10, "scope": "Targeted summer-school retest; kept separate", "run": "g10-summer-school-paired-live-20261216", "cases": 8, "calls": 16, "compassCue": 8, "ordinarySameChatCue": 6, "compassWins": 2, "ties": 6, "ordinaryWins": 0, "compassFullPath": 8, "ordinaryFullPath": 5, "ordinaryPartial": 1, "ordinaryNoCue": 2, "compassHigherTier": 3, "hierarchyTies": 5, "ordinaryHigherTier": 0, "tokens": 17485, "topics": "Trig paired cues, geometry lookalikes, field-only and branch-only clarification" },
+    { "grade": 11, "run": "g11-live-paired-combined-20261217-d477a366", "cases": 108, "plannedCalls": 220, "savedReplies": 218, "compassCue": 108, "ordinarySameChatCue": 100, "compassWins": 8, "ties": 100, "ordinaryWins": 0, "compassExactPath": 108, "ordinaryExactPath": 0, "ordinaryTaskCue": 100, "ordinaryNoCue": 8, "compassTierWins": 108, "hierarchyTies": 0, "ordinaryTierWins": 0, "tokens": 247101, "topics": "Algebra II, precalculus, financial mathematics, statistics and probability" },
+    { "grade": 12, "run": "g12-live-paired-combined-20261217", "cases": 129, "plannedCalls": 260, "savedReplies": 259, "compassCue": 124, "ordinarySameChatCue": 124, "compassWins": 5, "ties": 119, "ordinaryWins": 5, "compassExactPath": 116, "compassPartialPath": 8, "compassNoCue": 5, "ordinaryExactPath": 0, "ordinaryPartialPath": 124, "ordinaryNoCue": 5, "compassTierWins": 116, "hierarchyTies": 8, "ordinaryTierWins": 5, "compassTaskCue": 124, "ordinaryTaskCue": 124, "tokens": 303119, "topics": "Calculus, discrete mathematics, financial mathematics, linear algebra, precalculus, statistics/probability", "differentMisses": { "compassOnlyMissed": ["curve analysis", "separation of variables", "chi-square homogeneity", "vector operations", "shortest paths"], "ordinaryOnlyMissed": ["Rolle's theorem", "net change", "p-series", "effective interest rate", "inflation-adjusted return"] } }
+  ],
+  "grade10GeometryByField": [
+    { "field": "Circles", "cases": 10, "compassCue": 10, "ordinaryCue": 8 },
+    { "field": "Coordinate geometry", "cases": 10, "compassCue": 10, "ordinaryCue": 8 },
+    { "field": "Lines and angles", "cases": 10, "compassCue": 10, "ordinaryCue": 8 },
+    { "field": "Measurement and geometric modeling", "cases": 10, "compassCue": 10, "ordinaryCue": 8 },
+    { "field": "Proof and congruence", "cases": 12, "compassCue": 12, "ordinaryCue": 7 },
+    { "field": "Right triangles and trigonometry", "cases": 10, "compassCue": 10, "ordinaryCue": 5 },
+    { "field": "Similarity and proportion", "cases": 10, "compassCue": 10, "ordinaryCue": 10 },
+    { "field": "Transformations", "cases": 8, "compassCue": 8, "ordinaryCue": 5 },
+    { "field": "Triangle properties", "cases": 10, "compassCue": 10, "ordinaryCue": 6 }
+  ],
+  "hierarchyTiers": {
+    "grade11MatchedCases": 108,
+    "grade11": { "compass": { "exact": 108, "partial": 0, "noCue": 0 }, "ordinarySameChat": { "exact": 0, "partial": 100, "noCue": 8 } },
+    "grade12MatchedCases": 129,
+    "grade12": { "compass": { "exact": 116, "partial": 8, "noCue": 5 }, "ordinarySameChat": { "exact": 0, "partial": 124, "noCue": 5 } }
+  },
+  "limitations": [
+    "Grades 2-12 replayed saved Compass requests from isolated synthetic-host captures; the installed Compass app was not used for the provider comparisons.",
+    "Grade 1 was offline with a scripted provider and no live model responses.",
+    "The tests score first-reply topic delivery, not model understanding, math correctness, tutoring quality, or learning.",
+    "The grade series used several candidate commits; it is not a single-build evaluation.",
+    "Selected cases and one response per case/model do not support population-level statistical inference.",
+    "Token Jar/cup and basket integration was absent on the Grade 1 reset route and was not validated here.",
+    "The checkpoint-cap stress case failed to deliver a reader request."
+  ]
+}
+
