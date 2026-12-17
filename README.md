@@ -33,3 +33,11 @@ A fresh API-call replay on the existing fishing, fictional Holmes and jar-math p
 
 - [Replay results and limits](SCOPE_GATE_REPLAY_RESULTS.md)
 - [Recurring comparison protocol](NEXT_EXPERIMENT_PROTOCOL.md) — keeps frozen Compass and the 25/54 candidate as fixed arms against rolling summary and recent turns, with a full-transcript validity gate. It separates a one-tick live read check from synthetic benchmark scores.
+
+
+## Math continuity review: Grades 1–12
+
+The 2026-12-17 paired first-reply review covers 731 matched cases. Compass supplied a direct math-topic cue in 726/731 replies (99.3%); ordinary same-chat history did so in 432/731 (59.1%). The result supports the narrow handoff goal, while end-to-end app behavior, tutoring quality, and token-cup/basket promotion remain untested. The report includes the grade trend, Grade 10 field map, Grade 11–12 hierarchy tiers, token usage, run identifiers, and limits.
+
+- [Full Grades 1–12 report](MATH_CONTINUITY_GRADES_1_12.md)
+- [Machine-readable results](math-continuity-grade-1-12.json)
