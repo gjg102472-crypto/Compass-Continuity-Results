@@ -41,3 +41,10 @@ The 2026-12-17 paired first-reply review covers 731 matched cases. Compass suppl
 
 - [Full Grades 1–12 report](MATH_CONTINUITY_GRADES_1_12.md)
 - [Machine-readable results](math-continuity-grade-1-12.json)
+
+
+## Real-time Holmes, fishing, and Grade 7–9 math test
+
+A live paired run interleaved *A Scandal in Bohemia*, 17 fishing-poem fixtures, and 15 Grade 7–9 math prompts. Both arms answered all 15 math questions correctly. The Compass memory review retained the math topic list and identified the Holmes story, but the fishing/family theme was missing from the Holmes suggestion. The final neutral return question was never sent, so this run has no end-to-end continuity score and does not verify Token Jar/Basket promotion.
+
+- [Test protocol, heartbeat record, results, and limitations](REALTIME_HOLMES_FISHING_MATH_HEARTBEAT_TEST.md)
