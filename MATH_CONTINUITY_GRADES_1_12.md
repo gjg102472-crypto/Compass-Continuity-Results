@@ -161,4 +161,18 @@ The answer is therefore **“yes, for the tested first-reply handoff goal; not y
 - The primary live runs are Grade 2 `g2-live-mini-2026-12-16T110640-630Z`, Grade 3 `g3-live-mini-20261216T044017Z`, Grade 4 `g4-live-mini-20261216T142000Z`, Grade 5 `g5-live-repaired-20261216T081032`, Grade 6 `g6-live-prepared-20261216T161143Z`, Grade 7 `g7-live-paired-20261216`, Grade 8 `g8-live-paired-20261216`, Grade 9 `g9-live-paired-20261216`, Grade 10 Geometry `g10-offline-prepared-20261216` (the saved report and manifest record 180 live calls), Grade 10 summer school `g10-summer-school-paired-live-20261216`, and the combined Grade 11 and 12 reports dated 17 December 2026.
 - Raw local requests and replies remain in the corresponding run folders. This public-facing summary contains aggregates and test descriptions, not raw chat logs or credentials.
 
+## 19 December 2026: math handoff regression check
 
+This addendum records an offline continuity regression check using saved Grade 1–9 accepted-turn fixtures. It does not change the paired live-model scores elsewhere in this report.
+
+| Measure | Result |
+|---|---:|
+| Saved fixture handoff projections passed | 489/489 |
+| Expected math source available in the projected reset context | 489/489 |
+| Compact source-cited focus cue | 68 |
+| Full accepted-transcript fallback | 421 |
+| Focused automated checks | 63 passed, 0 failed |
+
+The fixtures covered math study that resumes after unrelated game turns, explicit corrections that change the active topic, fractional unit rates, and controls where game clues mention math without being homework. The source remained available either through the compact cue or the transcript fallback. The fallback preserves context but does not reduce the handoff size.
+
+The saved Grade 10–12 materials did not include the same accepted-turn replay fixtures, so they are outside this check. No live model calls were made. These results measure saved-source delivery and selected focus behavior; they do not measure model understanding or answer correctness. No Compass source code is included in this update.
