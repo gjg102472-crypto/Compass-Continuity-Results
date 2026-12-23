@@ -56,3 +56,10 @@ The first offline host-path check carried a corrected, user-defined word exercis
 The pair used two model calls, no retries, and 439 tokens total. The live packet was manually assembled from the offline fixture, and the offline extractor was scripted. The result supports the usefulness of this handoff for one task; it does not show that a model can create the memory record or estimate reliability.
 
 - [Cedar Pass protocol, paired replies, token use, and limits](CEDAR_PASS_CONTINUITY_TEST.md)
+
+
+## Cedar Orchard handoff diagnostic
+
+A small live diagnostic compared direct word-position instructions with full and compact reset handoffs. The compact source-linked card was usable in both observed batches, while the full-context handoff failed the underline marks in the original batch. The result is preliminary: the production field-card classifier, real Token Jar selection, and Basket path were not tested.
+
+- [Cedar Orchard handoff results and limits](CEDAR_ORCHARD_HANDOFF_RESULTS.md)
