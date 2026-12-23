@@ -48,3 +48,11 @@ The 2026-12-17 paired first-reply review covers 731 matched cases. Compass suppl
 A live paired run interleaved *A Scandal in Bohemia*, 17 fishing-poem fixtures, and 15 Grade 7–9 math prompts. Both arms answered all 15 math questions correctly. The Compass memory review retained the math topic list and identified the Holmes story, but the fishing/family theme was missing from the Holmes suggestion. The final neutral return question was never sent, so this run has no end-to-end continuity score and does not verify Token Jar/Basket promotion.
 
 - [Test protocol, heartbeat record, results, and limitations](REALTIME_HOLMES_FISHING_MATH_HEARTBEAT_TEST.md)
+
+## Cedar Pass: first receiving-agent result
+
+The first offline host-path check carried a corrected, user-defined word exercise through 30 turns and a reset. The focused host and continuity suite passed 15/15 checks. In a live receiving-agent pair, the no-memory arm said it lacked the exercise context; the Compass-memory arm recalled the correction and applied the rule to a new sentence, circling **chase** and underlining **cars**.
+
+The pair used two model calls, no retries, and 439 tokens total. The live packet was manually assembled from the offline fixture, and the offline extractor was scripted. The result supports the usefulness of this handoff for one task; it does not show that a model can create the memory record or estimate reliability.
+
+- [Cedar Pass protocol, paired replies, token use, and limits](CEDAR_PASS_CONTINUITY_TEST.md)
