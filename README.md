@@ -1,5 +1,7 @@
 # Can an AI carry a correction into a fresh conversation?
 
+Can a fresh assistant pick up where you left off? [Try the Compass handoff example.](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/guide/)
+
 Imagine telling an assistant, “Send the blue folder.” A moment later you correct yourself: “Use the green folder and hold it for review.” Then the conversation resets. An assistant that sends the green folder remembered the color and missed the instruction. The right answer is to hold the green folder for review. This invented example illustrates how the test was scored.
 
 Project Compass tested what happens when a reset arrives immediately after a person accepts a correction, before the next scheduled memory update finishes. Compass puts the accepted correction and its supporting earlier context into the handoff that the fresh conversation receives. The question was whether the assistant could choose **both the right item and the right action on its first response**.
