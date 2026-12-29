@@ -69,3 +69,7 @@ The pair used two model calls, no retries, and 439 tokens total. The live packet
 A small live diagnostic compared direct word-position instructions with full and compact reset handoffs. The compact source-linked card was usable in both observed batches, while the full-context handoff failed the underline marks in the original batch. The result is preliminary: the production field-card classifier, real Token Jar selection, and Basket path were not tested.
 
 - [Cedar Orchard handoff results and limits](CEDAR_ORCHARD_HANDOFF_RESULTS.md)
+
+## Timed continuity comparison
+
+[Holmes, poetry and math results](TIMED_CONTINUITY_RESULTS_20261229.md) · [Structured results](timed-continuity-results-20261229.json)
