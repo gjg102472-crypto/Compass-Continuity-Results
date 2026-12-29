@@ -1,3 +1,7 @@
+## Orchard circle guidance comparison
+
+The revised wording with thirdWord scored 198/200 circles and 170/200 underlines across 160 calls. The study used supplied memory and synthetic sentences. [Read the results and limits](ORCHARD_CIRCLE_GUIDANCE_RESULTS.md).
+
 # Can an AI carry a correction into a fresh conversation?
 
 Can a fresh assistant pick up where you left off? [Try the Compass handoff example.](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/guide/)
