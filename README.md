@@ -4,6 +4,12 @@
 
 [Plain-text introduction](COMPASS_INTRODUCTION.md) · [Public page directory](#public-page-directory) · [Contribute or suggest a correction](CONTRIBUTING.md)
 
+## Five volunteers wanted to test Compass on Windows or Mac
+
+I built Project Compass to explore whether a fresh AI agent can pick up where the last one left off. I’m looking for five people on Windows or Mac to help with one small piece: try a fresh install and see whether ChatGPT Desktop can report Compass’s session status. If it works, tell me. If you get stuck, the exact step where you stopped is just as useful.
+
+[Volunteer here for the Compass 0.6.8 installation test](https://github.com/gjg102472-crypto/Compass-Continuity-Results/issues/3).
+
 ## Orchard circle guidance comparison
 
 The revised wording with thirdWord scored 198/200 circles and 170/200 underlines across 160 calls. The study used supplied memory and synthetic sentences. [Read the results and limits](ORCHARD_CIRCLE_GUIDANCE_RESULTS.md).
