@@ -1,3 +1,7 @@
+# Project Compass · Public research
+
+[Start here](COMPASS_INTRODUCTION.md) · [Contribute or suggest a correction](CONTRIBUTING.md) · [Interactive guide](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/guide/)
+
 ## Orchard circle guidance comparison
 
 The revised wording with thirdWord scored 198/200 circles and 170/200 underlines across 160 calls. The study used supplied memory and synthetic sentences. [Read the results and limits](ORCHARD_CIRCLE_GUIDANCE_RESULTS.md).
