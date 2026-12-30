@@ -72,4 +72,8 @@ A small live diagnostic compared direct word-position instructions with full and
 
 ## Timed continuity comparison
 
+[Source-backed hard continuity rerun · December 30](HARD_CONTINUITY_RESULTS_20261230.md)
+compares matched Compass resets with heartbeat notes and with source turns.
+The test harness selected those turns; automatic capture remains unverified.
+
 [Holmes, poetry and math results](TIMED_CONTINUITY_RESULTS_20261229.md) · [Structured results](timed-continuity-results-20261229.json)
