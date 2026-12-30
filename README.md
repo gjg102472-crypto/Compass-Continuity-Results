@@ -6,6 +6,12 @@
 
 The revised wording with thirdWord scored 198/200 circles and 170/200 underlines across 160 calls. The study used supplied memory and synthetic sentences. [Read the results and limits](ORCHARD_CIRCLE_GUIDANCE_RESULTS.md).
 
+## Active Compass H3 check
+
+One connected 0.6.8 session accepted three H3 exchanges across about 6 minutes. The agent initiated the calls at due opportunities. The startup exchange also included H15. Automatic scheduling in an idle ChatGPT chat remains unverified.
+
+[Read the active session check](H3_ACTIVE_SESSION_CHECK_20261230.md)
+
 # Can an AI carry a correction into a fresh conversation?
 
 Can a fresh assistant pick up where you left off? [Try the Compass handoff example.](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/guide/)
