@@ -1,6 +1,8 @@
 # Project Compass · Public research
 
-[Start here](COMPASS_INTRODUCTION.md) · [Contribute or suggest a correction](CONTRIBUTING.md) · [Interactive guide](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/guide/)
+**[Project Compass homepage](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/)** — Can a fresh AI agent pick up where the last one left off?
+
+[Plain-text introduction](COMPASS_INTRODUCTION.md) · [Public page directory](#public-page-directory) · [Contribute or suggest a correction](CONTRIBUTING.md)
 
 ## Orchard circle guidance comparison
 
@@ -87,3 +89,12 @@ compares matched Compass resets with heartbeat notes and with source turns.
 The test harness selected those turns; automatic capture remains unverified.
 
 [Holmes, poetry and math results](TIMED_CONTINUITY_RESULTS_20261229.md) · [Structured results](timed-continuity-results-20261229.json)
+
+## Public page directory
+
+- **Start here** · [Project homepage](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/) · [Study guide](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/guide/) · [Systems and testing](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/evidence/)
+- **Handoff experiments** · [Math report](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/math-report/) · [Grade 12 miss audit](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/grade12-miss-audit/) · [Cedar Pass](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/cedar-pass/) · [Cedar Orchard](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/cedar-orchard/) · [Orchard circle guidance](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/orchard-circle/)
+- **Field cards** · [Card studies](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/learning-field-catalog/) · [Vocabulary drafts](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/learning-field-catalog/vocabulary/) · [Field-card reference](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/learning-field-catalog/reference/) · [Field-card integration](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/field-card-integration/)
+- **Later tests and review** · [V3 source focus](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/source-focus-v3/) · [Holmes, poetry and math](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/timed-continuity-results/) · [How to contribute](https://compass-math-continuity-grades-1-12.freshname16.chatgpt.site/contribute/)
+
+If your browser cannot open the hosted pages, the [project introduction](COMPASS_INTRODUCTION.md) and the research reports linked above can be read directly on GitHub.
